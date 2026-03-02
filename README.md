@@ -1,0 +1,1 @@
+Developed a Retrieval-Augmented Generation (RAG) based AI assistant using OpenAI API, Node.js, and vector embeddings. The system allows users to ask questions and receive accurate answers based on company-specific data stored in a vector database. Implemented document embedding, vector search, and AI-generated responses to create a custom knowledge-based chatbot.
