@@ -1,0 +1,210 @@
+**DataVault Customer Policies**
+
+Company Name: DataVault
+Product: Personal Data Wallet
+Version: 1.0
+founder: dilliram and govinda
+
+
+---
+
+### 1. About DataVault
+
+DataVault is a personal data wallet that allows users to securely store, manage, and control their personal data using cryptographic keys and seed phrases.
+
+Users fully own their data and DataVault cannot access or modify personal data without user permission.
+
+DataVault provides a secure platform where users can:
+
+* Store personal identity data
+* Store documents
+* Manage permissions
+* Share selected data with companies
+* Sell data voluntarily
+* Control data access
+
+DataVault follows the principle:
+
+"Users Own Their Data."
+
+---
+
+### 2. Account Ownership
+
+Each DataVault account is controlled by:
+
+* A seed phrase
+* A private key
+
+Users are responsible for keeping their seed phrase safe.
+
+If a seed phrase is lost:
+
+* DataVault cannot recover the account
+* DataVault cannot reset access
+* DataVault cannot retrieve private data
+
+This is a non-custodial system.
+
+---
+
+### 3. Data Ownership Policy
+
+Users retain full ownership of their data.
+
+DataVault:
+
+* Does not sell user data without permission
+* Does not access private data
+* Does not modify user data
+
+Users decide:
+
+* What data to store
+* What data to share
+* Which companies can access data
+
+---
+
+### 4. Data Sharing Policy
+
+Users can choose to share data with companies.
+
+Before sharing:
+
+* Users must approve the request
+* Users must see what data will be shared
+* Users must confirm permission
+
+Users can revoke access anytime.
+
+After revocation:
+
+* Companies cannot request new data
+* Previously shared data may remain with companies.
+
+---
+
+### 5. Data Monetization Policy
+
+Users may choose to monetize their data.
+
+This means:
+
+* Users can allow companies to use selected data
+* Users may receive payment or rewards
+* Users must approve monetization requests
+
+DataVault never sells data automatically.
+
+All monetization requires user approval.
+
+user will get rewards in crypto such bitcoin and solana.
+
+---
+
+### 6. Security Policy
+
+DataVault uses:
+
+* End-to-end encryption
+* Private key authentication
+* Secure storage
+* Encrypted communication
+
+DataVault employees cannot view private user data.
+
+Only users with correct keys can access data.
+
+---
+
+### 7. Privacy Policy
+
+DataVault respects user privacy.
+
+DataVault collects limited information:
+
+* Public wallet address
+* Usage statistics
+* System logs
+
+DataVault does not collect:
+
+* Private documents
+* Passwords
+* Personal notes
+* Identity documents without encryption
+
+---
+
+### 8. Company Access Policy
+
+Companies requesting user data must:
+
+* Register on DataVault
+* Verify their identity
+* Explain purpose of data usage
+
+Users can see:
+
+* Company name
+* Requested data
+* Purpose
+* Duration of access
+
+---
+
+### 9. Refund Policy
+
+Subscription fees are refundable within 7 days.
+
+Conditions:
+
+* No excessive API usage
+* No policy violations
+
+Refund requests must be sent to:
+
+[support@datavault.ai](mailto:support@datavault.ai)
+
+---
+
+### 10. Acceptable Use Policy
+
+Users must not:
+
+* Upload illegal content
+* Upload stolen data
+* Impersonate other people
+* Abuse the platform
+
+Violation may result in account suspension.
+
+---
+
+### 11. Support Policy
+
+Users can contact support:
+
+Email:
+
+[support@datavault.ai](mailto:support@datavault.ai)
+
+Response time:
+
+24–48 hours.
+
+---
+
+### 12. Vision
+
+DataVault aims to create a world where:
+
+* People control their data
+* Companies request permission
+* Users earn from their data
+* Privacy is respected
+
+DataVault believes:
+
+"Personal data belongs to individuals, not corporations."
